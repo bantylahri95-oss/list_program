@@ -19,3 +19,4 @@ passed = len([s for s in scores if s >= 40])
 
 print("Updated Scores:", scores)
 print("Students Passed:", passed)
+
